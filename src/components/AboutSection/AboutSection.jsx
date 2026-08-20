@@ -2,16 +2,14 @@ import './AboutSection.css';
 
 function AboutSection() {
   return (
-    <section id="about" className="about-section">
-      <div className="about-wrapper container">
-        <div className="about-image">
-          <img src="/profile_pic.jpeg" alt="Rashmi KP" />
+    <section id='about' className='about-section'>
+      <div className='about-wrapper container'>
+        <div className='about-image'>
+          <img src='/profile_pic.jpeg' alt='Rashmi KP' />
         </div>
-        <div className="about-copy">
+        <div className='about-copy'>
           <h1>About Me</h1>
-          <p>
-            Hi! I'm Rashmi, a developer based in India building fast, accessible web experiences.
-          </p>
+          <p>Hi! I'm Rashmi KP, a developer based in India building fast, accessible web experiences.</p>
         </div>
       </div>
     </section>
